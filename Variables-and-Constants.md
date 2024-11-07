@@ -14,3 +14,7 @@ var list = [1, 2, 3]
 ```swift
 var dict = {"a":1, "b":2}
 ```
+## Макросы
+```c
+#define MY_MACRO 5
+```
